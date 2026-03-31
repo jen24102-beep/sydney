@@ -10,7 +10,7 @@ Data Scientist | Math Tutor | Brigham Young University-Idaho
 | <a href="linkedin.com/in/sydney-jensen-5554b83b3">My LinkedIn page</a>
 </div>
 
-https://jen24102-beep.github.io/sydney/
+
 ## Education
 Bachelor of Science in Data Science | Brigham Young University-Idaho | 2025-Present
 
